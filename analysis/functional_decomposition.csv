@@ -1,0 +1,20 @@
+Function_ID,Parent_ID,Function,Requirement_UID
+F0,,Manage thread execution and synchronization,
+F1,F0,Manage thread scheduling,
+F1.1,F1,Make waiting thread ready,ZEP-SRS-2-4
+F1.2,F1,Compare thread priorities,ZEP-SRS-2-8
+F1.3,F1,Preempt running thread,ZEP-SRS-2-9
+F1.4,F1,Select next eligible thread,ZEP-SRS-2-12
+F1.5,F1,Order equal priority threads,ZEP-SRS-2-13
+F2,F0,Manage mutex synchronization,
+F2.1,F2,Maintain exclusive ownership,ZEP-SRS-6-1
+F2.2,F2,Block competing thread,ZEP-SRS-6-6
+F2.3,F2,Handle mutex acquisition timeout,ZEP-SRS-6-8
+F2.4,F2,Reject unauthorized unlock,ZEP-SRS-6-11
+F2.5,F2,Manage inherited priority,ZEP-SRS-6-12
+F3,F0,Manage semaphore synchronization,
+F3.1,F3,Acquire available semaphore,ZEP-SRS-5-7
+F3.2,F3,Block and resume waiting thread,ZEP-SRS-5-8
+F3.3,F3,Handle semaphore acquisition timeout,ZEP-SRS-5-10
+F3.4,F3,Reject unavailable nonblocking acquisition,ZEP-SRS-5-11
+F3.5,F3,Select highest priority waiter,ZEP-SRS-5-14

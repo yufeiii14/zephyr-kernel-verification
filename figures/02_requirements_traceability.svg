@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="355" viewBox="0 0 1200 355" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="355" rx="0" fill="#FFFFFF" stroke="none"/>
+<text x="35" y="45" font-size="27" fill="#172B40" font-weight="700" text-anchor="start">Requirements-to-Evidence Traceability</text>
+<text x="35" y="75" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Selected subsystem | Zephyr v4.2.0</text>
+<rect x="28" y="125" width="205" height="120" rx="8" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="130" y="160" font-size="18" fill="#315B86" font-weight="700" text-anchor="middle">Requirements</text>
+<text x="130" y="192" font-size="15" fill="#172B40" font-weight="400" text-anchor="middle">15 software requirements</text>
+<line x1="236" y1="185" x2="258" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="250" y1="180" x2="258" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="250" y1="190" x2="258" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<rect x="263" y="125" width="205" height="120" rx="8" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="365" y="160" font-size="18" fill="#315B86" font-weight="700" text-anchor="middle">Functions</text>
+<text x="365" y="192" font-size="15" fill="#172B40" font-weight="400" text-anchor="middle">15 leaf mappings</text>
+<line x1="471" y1="185" x2="493" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="485" y1="180" x2="493" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="485" y1="190" x2="493" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<rect x="498" y="125" width="205" height="120" rx="8" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="600" y="160" font-size="18" fill="#315B86" font-weight="700" text-anchor="middle">Implementation</text>
+<text x="600" y="192" font-size="15" fill="#172B40" font-weight="400" text-anchor="middle">3 kernel components</text>
+<line x1="706" y1="185" x2="728" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="720" y1="180" x2="728" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="720" y1="190" x2="728" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<rect x="733" y="125" width="205" height="120" rx="8" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="835" y="160" font-size="18" fill="#315B86" font-weight="700" text-anchor="middle">Verification</text>
+<text x="835" y="192" font-size="15" fill="#172B40" font-weight="400" text-anchor="middle">15 requirement-based</text>
+<text x="835" y="212" font-size="15" fill="#172B40" font-weight="400" text-anchor="middle">tests</text>
+<line x1="941" y1="185" x2="963" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="955" y1="180" x2="963" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<line x1="955" y1="190" x2="963" y2="185" stroke="#315B86" stroke-width="2" stroke-dasharray=""/>
+<rect x="968" y="125" width="205" height="120" rx="8" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="1070" y="160" font-size="18" fill="#315B86" font-weight="700" text-anchor="middle">Evidence</text>
+<text x="1070" y="192" font-size="15" fill="#172B40" font-weight="400" text-anchor="middle">750 test executions</text>
+<text x="35" y="295" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Scope: selected requirements and tested configurations; not a certification claim.</text>
+</svg>

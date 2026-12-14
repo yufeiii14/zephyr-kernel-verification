@@ -1,0 +1,33 @@
+Zephyr RTOS: Kernel Verification and Functional Safety Analysis
+
+The original project code is licensed under the Apache License,
+Version 2.0.
+
+This repository contains requirement titles and statements
+extracted from the Zephyr Project Requirements Management
+Repository:
+
+https://github.com/zephyrproject-rtos/reqmgmt
+
+Source revision:
+713e8438dd5270534e08e19818376c46f250cf34
+
+Source documents:
+- docs/system_requirements/index.sdoc
+- docs/software_requirements/thread_scheduling.sdoc
+- docs/software_requirements/mutex.sdoc
+- docs/software_requirements/semaphore.sdoc
+
+These source documents are licensed under Apache-2.0.
+
+The extracted requirements have been selected, reformatted
+into CSV datasets, and supplemented with project-specific
+functional mappings, traceability analysis, and verification
+results.
+
+Zephyr RTOS is maintained by the Zephyr Project and its
+contributors. The upstream kernel source code is not
+redistributed in this repository.
+
+This is an academic engineering project and is not an
+official Zephyr safety certification effort.

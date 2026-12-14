@@ -1,0 +1,6 @@
+Requirement_UID,Function,Implementation,Code_Lines,Dependency,Existing_Test,Potential_Risk,Static_Analysis_Status,Runtime_Verification
+ZEP-SRS-2-4,Make waiting thread ready,z_ready_thread; ready_thread,sched.c:338-364,Semaphore event; wait queue,test_preempt; test_pending_thread_wakeup,Missed or incorrect wakeup,Mapped with event conditions,Not run
+ZEP-SRS-2-8,Compare numeric priorities,z_sched_prio_cmp,priority_q.h,Priority queue backend,test_priority_scheduling; test_priority_preemptible,Incorrect priority ordering,Mapped,Not run
+ZEP-SRS-2-9,Preempt current thread,update_cache; should_preempt; z_reschedule,sched.c:288-314;735-757; kthread.h:203-238,Context switch; scheduler lock,test_priority_preemptible; test_preempt,Incorrect preemption,Mapped with configuration conditions,Not run
+ZEP-SRS-2-12,Select next eligible thread,runq_best; next_up,sched.c:96-99;167-253,Ready queue; CPU eligibility,test_priority_scheduling,Incorrect thread selection,Single-core mapping; SMP excluded,Not run
+ZEP-SRS-2-13,Order equal priority threads,z_priq_simple_add; runq_best,priority_q.h; sched.c:96-99,Queue insertion order; scheduling configuration,test_preempt,Incorrect equal priority ordering,Partial verification evidence,Not run

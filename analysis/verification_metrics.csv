@@ -1,0 +1,4 @@
+Test_ID,Metric,Samples,Requested_Timeout_ms,Mean_ms,Min_ms,Max_ms,Sample_StdDev_ms,Timeout_Overrun_ms
+TC-SEM-03,elapsed_ms,30,100,110.0,110.0,110.0,0.0,10.0
+TC-MTX-03,elapsed_ms,30,100,110.0,110.0,110.0,0.0,10.0
+TC-MTX-02,wait_ms,30,,40.0,40.0,40.0,0.0,

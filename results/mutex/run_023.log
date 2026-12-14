@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.2.0 ***
+BEGIN,MUTEX_VERIFICATION
+OBS,TC-MTX-01,resource_before=1,resource_after=2,overlap=0
+RESULT,TC-MTX-01,ZEP-SRS-6-1,PASS
+OBS,TC-MTX-02,entered=1,before=0,after=1,ret=0,wait_ms=40,join=0
+RESULT,TC-MTX-02,ZEP-SRS-6-6,PASS
+OBS,TC-MTX-03,requested_ms=100,elapsed_ms=110,ret=-11,acquired=0
+RESULT,TC-MTX-03,ZEP-SRS-6-8,PASS
+OBS,TC-MTX-04,nonowner_unlock=-1,lock_probe=-16,owner_unlock=0
+RESULT,TC-MTX-04,ZEP-SRS-6-11,PASS
+OBS,TC-MTX-05,original=5,first_inherited=3,second_inherited=1,held=1,restored=5,both_waiting=1,high_order=1,low_order=2
+RESULT,TC-MTX-05,ZEP-SRS-6-12,PASS
+SUMMARY,passed=5,failed=0,total=5

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="485" viewBox="0 0 1200 485" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="485" rx="0" fill="#FFFFFF" stroke="none"/>
+<text x="35" y="45" font-size="27" fill="#172B40" font-weight="700" text-anchor="start">Observed Mutex Priority Inheritance</text>
+<text x="35" y="75" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">TC-MTX-05 | Lower numerical priority means higher scheduling priority</text>
+<text x="80" y="130" font-size="16" fill="#64748B" font-weight="400" text-anchor="middle">1</text>
+<line x1="105" y1="125" x2="1135" y2="125" stroke="#DCE3EB" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="188" font-size="16" fill="#64748B" font-weight="400" text-anchor="middle">2</text>
+<line x1="105" y1="183" x2="1135" y2="183" stroke="#DCE3EB" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="246" font-size="16" fill="#64748B" font-weight="400" text-anchor="middle">3</text>
+<line x1="105" y1="241" x2="1135" y2="241" stroke="#DCE3EB" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="304" font-size="16" fill="#64748B" font-weight="400" text-anchor="middle">4</text>
+<line x1="105" y1="299" x2="1135" y2="299" stroke="#DCE3EB" stroke-width="1" stroke-dasharray=""/>
+<text x="80" y="362" font-size="16" fill="#64748B" font-weight="400" text-anchor="middle">5</text>
+<line x1="105" y1="357" x2="1135" y2="357" stroke="#DCE3EB" stroke-width="1" stroke-dasharray=""/>
+<line x1="150" y1="357" x2="385" y2="241" stroke="#315B86" stroke-width="3" stroke-dasharray="8 4"/>
+<line x1="385" y1="241" x2="620" y2="125" stroke="#315B86" stroke-width="3" stroke-dasharray="8 4"/>
+<line x1="620" y1="125" x2="855" y2="125" stroke="#315B86" stroke-width="3" stroke-dasharray="8 4"/>
+<line x1="855" y1="125" x2="1090" y2="357" stroke="#315B86" stroke-width="3" stroke-dasharray="8 4"/>
+<rect x="141" y="348" width="18" height="18" rx="9" fill="#287D65" stroke="none"/>
+<text x="150" y="340" font-size="20" fill="#287D65" font-weight="700" text-anchor="middle">5</text>
+<text x="150" y="397" font-size="17" fill="#172B40" font-weight="700" text-anchor="middle">Initial</text>
+<rect x="376" y="232" width="18" height="18" rx="9" fill="#287D65" stroke="none"/>
+<text x="385" y="224" font-size="20" fill="#287D65" font-weight="700" text-anchor="middle">3</text>
+<text x="385" y="397" font-size="17" fill="#172B40" font-weight="700" text-anchor="middle">Waiter A</text>
+<rect x="611" y="116" width="18" height="18" rx="9" fill="#287D65" stroke="none"/>
+<text x="620" y="108" font-size="20" fill="#287D65" font-weight="700" text-anchor="middle">1</text>
+<text x="620" y="397" font-size="17" fill="#172B40" font-weight="700" text-anchor="middle">Waiter B</text>
+<rect x="846" y="116" width="18" height="18" rx="9" fill="#287D65" stroke="none"/>
+<text x="855" y="108" font-size="20" fill="#287D65" font-weight="700" text-anchor="middle">1</text>
+<text x="855" y="397" font-size="17" fill="#172B40" font-weight="700" text-anchor="middle">While held</text>
+<rect x="1081" y="348" width="18" height="18" rx="9" fill="#287D65" stroke="none"/>
+<text x="1090" y="340" font-size="20" fill="#287D65" font-weight="700" text-anchor="middle">5</text>
+<text x="1090" y="397" font-size="17" fill="#172B40" font-weight="700" text-anchor="middle">After release</text>
+<text x="35" y="450" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Discrete priority observations; connecting segments do not represent measured transition durations.</text>
+</svg>

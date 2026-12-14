@@ -1,0 +1,12 @@
+========== ZEPHYR VERSION ==========
+v4.2.0
+413b789deb391d3a37d06b463288a5fe765ee57e
+========== REQUIREMENTS VERSION ==========
+713e8438dd5270534e08e19818376c46f250cf34
+========== ZEPHYR WORKING TREE ==========
+========== EXECUTABLE CHECKSUMS ==========
+29d79a91432f1e7cf4db7d5687d4d720b104775c71adb1ebe49c421118869d76  build/semaphore/zephyr/zephyr.exe
+12516ff019f1f45be159ee6173e83272e1c509ef8228cc0643d81f882411360f  build/mutex/zephyr/zephyr.exe
+1c53973af170349528d90acb77b4952fa8f494b7707764b7c00a6641f8bc19c9  build/scheduler/zephyr/zephyr.exe
+f228448c49863a8f92fa8af5bd3a5acaf09f95385c12d54828e2db74109d3a08  build/semaphore_tick1000/zephyr/zephyr.exe
+4348b4e4d0e4fdbae1590d64a62b62e36facd390b2cb2303acf3cd4de0ddbf39  build/mutex_tick1000/zephyr/zephyr.exe

@@ -1,0 +1,6 @@
+Requirement_UID,Function,Implementation,Code_Lines,Dependency,Existing_Test,Potential_Risk,Static_Analysis_Status,Runtime_Verification
+ZEP-SRS-6-1,Maintain exclusive ownership,z_impl_k_mutex_lock; z_impl_k_mutex_unlock,mutex.c:117-135;247-277,Spinlock; ownership state,test_mutex_recursive,Concurrent access to shared resource,Mapped,Not run
+ZEP-SRS-6-6,Block competing thread,z_impl_k_mutex_lock,mutex.c:137-166,z_pend_curr; wait queue,test_mutex_reent_lock_timeout_pass,Incorrect blocking or ownership transfer,Mapped with waiting conditions,Not run
+ZEP-SRS-6-8,Handle mutex timeout,z_impl_k_mutex_lock,mutex.c:168-198,Scheduler timeout; owner priority adjustment,test_mutex_reent_lock_timeout_fail; test_mutex_timeout_race_during_priority_inversion,Incorrect timeout or null owner access,Mapped,Not run
+ZEP-SRS-6-11,Reject unauthorized unlock,z_impl_k_mutex_unlock,mutex.c:219-231,CHECKIF; owner identity,test_mutex_priority_inheritance,Unauthorized resource release,Mapped subject to check configuration,Not run
+ZEP-SRS-6-12,Manage inherited priority,new_prio_for_inheritance; adjust_owner_prio,mutex.c:82-103;147-154;178-187;254,Priority ceiling; scheduler; wait queue,test_mutex_priority_inheritance; test_complex_inversion,Priority inversion or incorrect priority restoration,Partial mapping; configuration and scheduler dependency pending,Not run

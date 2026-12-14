@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="375" viewBox="0 0 1200 375" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="375" rx="0" fill="#FFFFFF" stroke="none"/>
+<text x="35" y="45" font-size="27" fill="#172B40" font-weight="700" text-anchor="start">Observed Higher-Priority Thread Preemption</text>
+<text x="35" y="75" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">TC-SCH-03 | Execution order rather than physical timing</text>
+<text x="35" y="155" font-size="18" fill="#172B40" font-weight="700" text-anchor="start">Main thread</text>
+<text x="35" y="178" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Priority 5</text>
+<text x="35" y="250" font-size="18" fill="#172B40" font-weight="700" text-anchor="start">High-priority thread</text>
+<text x="35" y="273" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Priority 1</text>
+<rect x="275" y="130" width="270" height="65" rx="6" fill="#315B86" stroke="none"/>
+<text x="410" y="155" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">Sequence 1</text>
+<text x="410" y="178" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="middle">Main before event</text>
+<rect x="575" y="225" width="270" height="65" rx="6" fill="#287D65" stroke="none"/>
+<text x="710" y="250" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">Sequence 2</text>
+<text x="710" y="273" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="middle">High-priority execution</text>
+<rect x="875" y="130" width="270" height="65" rx="6" fill="#315B86" stroke="none"/>
+<text x="1010" y="155" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">Sequence 3</text>
+<text x="1010" y="178" font-size="14" fill="#FFFFFF" font-weight="400" text-anchor="middle">Main resumes</text>
+<line x1="545" y1="163" x2="575" y2="258" stroke="#315B86" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="845" y1="258" x2="875" y2="163" stroke="#315B86" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="35" y="340" font-size="16" fill="#172B40" font-weight="700" text-anchor="start">The higher-priority thread executed before the main thread continued after semaphore release.</text>
+</svg>

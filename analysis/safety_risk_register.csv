@@ -1,0 +1,11 @@
+Risk_ID,Potential_Failure_Mode,Potential_System_Effect,Related_Requirements,Residual_Evidence_Gap,Recommended_Control
+R01,Incorrect priority-based scheduling,Delayed execution of critical tasks,ZEP-SRS-2-8; ZEP-SRS-2-9; ZEP-SRS-2-12,Complex workloads and deadline guarantees not evaluated,Workload stress testing and schedulability analysis
+R02,Incorrect ordering of equal-priority threads,Unpredictable execution order,ZEP-SRS-2-13,Long-duration fairness not evaluated,Extended scheduling and starvation analysis
+R03,Lost or incorrect thread wakeup,Required application function may fail to execute,ZEP-SRS-2-4; ZEP-SRS-5-8,Interrupt-driven wakeups and concurrent events not evaluated,Event and interrupt integration testing
+R04,Failure of mutual exclusion or ownership enforcement,Shared resource corruption,ZEP-SRS-6-1; ZEP-SRS-6-6; ZEP-SRS-6-11,Complex resource dependencies not evaluated,Concurrent resource stress and ownership testing
+R05,Incorrect priority inheritance,Priority inversion and delayed critical execution,ZEP-SRS-6-12,Nested mutexes and multiple-resource contention not evaluated,Priority inversion and nested mutex testing
+R06,Misinterpretation of timeout precision,Application timing assumptions may be violated,ZEP-SRS-6-8; ZEP-SRS-5-10,Physical hardware response times not measured,Account for tick granularity and validate hardware timing
+R07,Incorrect semaphore acquisition or waiter selection,Incorrect resource allocation or delayed critical tasks,ZEP-SRS-5-7; ZEP-SRS-5-11; ZEP-SRS-5-14,High-contention workloads and ISR interactions not evaluated,Resource contention and interrupt testing
+R08,Requirement and implementation version mismatch,Traceability evidence may become outdated,ALL_SELECTED,Draft requirements snapshot differs in date from code release,Pin versions and perform change impact analysis
+R09,Insufficient verification scope,Untested failure modes may remain undetected,ALL_SELECTED,Single-core native simulation and limited scenarios,Hardware testing and broader configuration coverage
+R10,Incomplete structural code coverage,Unexecuted implementation paths may contain defects,ALL_SELECTED,Statement and branch coverage not measured,Structural coverage analysis and additional targeted tests

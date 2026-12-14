@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="460" rx="0" fill="#FFFFFF" stroke="none"/>
+<text x="35" y="45" font-size="27" fill="#172B40" font-weight="700" text-anchor="start">Requirement-Based Experimental Verification</text>
+<text x="35" y="75" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Test case executions by component and configuration</text>
+<text x="340" y="118" font-size="18" fill="#315B86" font-weight="700" text-anchor="start">100 Hz baseline</text>
+<text x="785" y="118" font-size="18" fill="#287D65" font-weight="700" text-anchor="start">1000 Hz variant</text>
+<text x="35" y="177" font-size="20" fill="#172B40" font-weight="700" text-anchor="start">Scheduler</text>
+<rect x="340" y="150" width="350" height="48" rx="5" fill="#E2E8F0" stroke="none"/>
+<rect x="340" y="150" width="350.0" height="48" rx="5" fill="#315B86" stroke="none"/>
+<text x="515" y="180" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">150/150 PASS</text>
+<rect x="785" y="150" width="350" height="48" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="960" y="180" font-size="16" fill="#64748B" font-weight="400" text-anchor="middle">Not evaluated</text>
+<text x="35" y="259" font-size="20" fill="#172B40" font-weight="700" text-anchor="start">Mutex</text>
+<rect x="340" y="232" width="350" height="48" rx="5" fill="#E2E8F0" stroke="none"/>
+<rect x="340" y="232" width="350.0" height="48" rx="5" fill="#315B86" stroke="none"/>
+<text x="515" y="262" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">150/150 PASS</text>
+<rect x="785" y="232" width="350" height="48" rx="5" fill="#E2E8F0" stroke="none"/>
+<rect x="785" y="232" width="350.0" height="48" rx="5" fill="#287D65" stroke="none"/>
+<text x="960" y="262" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">150/150 PASS</text>
+<text x="35" y="341" font-size="20" fill="#172B40" font-weight="700" text-anchor="start">Semaphore</text>
+<rect x="340" y="314" width="350" height="48" rx="5" fill="#E2E8F0" stroke="none"/>
+<rect x="340" y="314" width="350.0" height="48" rx="5" fill="#315B86" stroke="none"/>
+<text x="515" y="344" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">150/150 PASS</text>
+<rect x="785" y="314" width="350" height="48" rx="5" fill="#E2E8F0" stroke="none"/>
+<rect x="785" y="314" width="350.0" height="48" rx="5" fill="#287D65" stroke="none"/>
+<text x="960" y="344" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">150/150 PASS</text>
+<text x="35" y="425" font-size="20" fill="#287D65" font-weight="700" text-anchor="start">Total: 750/750 passing test executions.</text>
+</svg>

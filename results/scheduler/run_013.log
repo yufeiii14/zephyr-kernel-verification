@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.2.0 ***
+BEGIN,SCHEDULER_VERIFICATION
+OBS,TC-SCH-01,entered=1,before_event=0,immediate=0,after_schedule=1,ret=0,current_ok=1
+RESULT,TC-SCH-01,ZEP-SRS-2-4,PASS
+OBS,TC-SCH-02,ready_before_run=1,priority_a=4,priority_b=1,order_a=2,order_b=1
+RESULT,TC-SCH-02,ZEP-SRS-2-8,PASS
+OBS,TC-SCH-03,waiting=1,main_before=1,high_thread=2,main_after=3,completed_on_return=1
+RESULT,TC-SCH-03,ZEP-SRS-2-9,PASS
+OBS,TC-SCH-04,ready_before_run=1,priority_a=4,priority_b=2,priority_c=1,order_a=3,order_b=2,order_c=1
+RESULT,TC-SCH-04,ZEP-SRS-2-12,PASS
+OBS,TC-SCH-05,ready_before_run=1,priority=2,ready_sequence=B-C-A,order_a=3,order_b=1,order_c=2
+RESULT,TC-SCH-05,ZEP-SRS-2-13,PASS
+SUMMARY,passed=5,failed=0,total=5

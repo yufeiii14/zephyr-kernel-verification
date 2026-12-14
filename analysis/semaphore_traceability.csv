@@ -1,0 +1,6 @@
+Requirement_UID,Function,Implementation,Code_Lines,Dependency,Existing_Test,Potential_Risk,Static_Analysis_Status,Runtime_Verification
+ZEP-SRS-5-7,Acquire available semaphore,z_impl_k_sem_take,sem.c:143-148,Spinlock,test_sem_take_no_wait,Incorrect resource count,Mapped,Not run
+ZEP-SRS-5-8,Block and resume waiting thread,z_impl_k_sem_take,sem.c:156-163,sched.c:620-640; sem.c:103-115,test_sem_take_timeout_forever,Incorrect thread blocking or wakeup,Mapped with waiting conditions,Not run
+ZEP-SRS-5-10,Handle acquisition timeout,z_impl_k_sem_take,sem.c:158-163,sched.c:581-617; arch/posix/core/swap.c:38; kswap.h:108,test_sem_take_timeout_fails,Incorrect timeout error handling,Return value paths located; active configuration pending,Not run
+ZEP-SRS-5-11,Reject unavailable nonblocking acquisition,z_impl_k_sem_take,sem.c:150-154,Spinlock,test_sem_take_no_wait_fails,Unexpected blocking or error code,Mapped,Not run
+ZEP-SRS-5-14,Select highest priority waiter,z_impl_k_sem_give,sem.c:103-115,ksched.h:162-178; priority_q.h:42-49,test_priority_preemptible_wait_prio; independent test proposed,Incorrect waiter selection,Priority queue mapped; targeted runtime verification pending,Not run

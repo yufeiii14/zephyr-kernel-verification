@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.2.0 ***
+BEGIN,SEMAPHORE_VERIFICATION
+OBS,TC-SEM-01,before=2,after=1,ret=0
+RESULT,TC-SEM-01,ZEP-SRS-5-7,PASS
+OBS,TC-SEM-02,entered=1,before=0,after=1,ret=0,join=0
+RESULT,TC-SEM-02,ZEP-SRS-5-8,PASS
+OBS,TC-SEM-03,requested_ms=100,elapsed_ms=110,ret=-11
+RESULT,TC-SEM-03,ZEP-SRS-5-10,PASS
+OBS,TC-SEM-04,ret=-16,count=0
+RESULT,TC-SEM-04,ZEP-SRS-5-11,PASS
+OBS,TC-SEM-05,both_waiting=1,high_first=1,high_order=1,low_order=2,high_ret=0,low_ret=0,high_join=0,low_join=0
+RESULT,TC-SEM-05,ZEP-SRS-5-14,PASS
+SUMMARY,passed=5,failed=0,total=5

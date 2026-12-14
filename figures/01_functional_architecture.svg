@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="730" rx="0" fill="#FFFFFF" stroke="none"/>
+<text x="35" y="45" font-size="27" fill="#172B40" font-weight="700" text-anchor="start">Functional Architecture of the Selected Zephyr Subsystem</text>
+<text x="35" y="75" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Requirements-derived model | 19 functional nodes</text>
+<rect x="350" y="105" width="500" height="65" rx="8" fill="#315B86" stroke="none"/>
+<text x="600" y="131" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">F0</text>
+<text x="600" y="153" font-size="19" fill="#FFFFFF" font-weight="700" text-anchor="middle">Thread Execution and Synchronization</text>
+<line x1="600" y1="170" x2="600" y2="190" stroke="#64748B" stroke-width="2" stroke-dasharray=""/>
+<line x1="210" y1="190" x2="990" y2="190" stroke="#64748B" stroke-width="2" stroke-dasharray=""/>
+<line x1="210" y1="190" x2="210" y2="210" stroke="#64748B" stroke-width="2" stroke-dasharray=""/>
+<rect x="30" y="210" width="360" height="65" rx="6" fill="#315B86" stroke="none"/>
+<text x="210" y="235" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">F1</text>
+<text x="210" y="258" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Manage thread scheduling</text>
+<rect x="30" y="292" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="42" y="312" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F1.1  ZEP-SRS-2-4</text>
+<text x="42" y="334" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Make waiting thread ready</text>
+<rect x="30" y="372" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="42" y="392" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F1.2  ZEP-SRS-2-8</text>
+<text x="42" y="414" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Compare thread priorities</text>
+<rect x="30" y="452" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="42" y="472" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F1.3  ZEP-SRS-2-9</text>
+<text x="42" y="494" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Preempt running thread</text>
+<rect x="30" y="532" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="42" y="552" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F1.4  ZEP-SRS-2-12</text>
+<text x="42" y="574" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Select next eligible thread</text>
+<rect x="30" y="612" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="42" y="632" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F1.5  ZEP-SRS-2-13</text>
+<text x="42" y="654" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Order equal priority threads</text>
+<line x1="600" y1="190" x2="600" y2="210" stroke="#64748B" stroke-width="2" stroke-dasharray=""/>
+<rect x="420" y="210" width="360" height="65" rx="6" fill="#315B86" stroke="none"/>
+<text x="600" y="235" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">F2</text>
+<text x="600" y="258" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Manage mutex synchronization</text>
+<rect x="420" y="292" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="432" y="312" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F2.1  ZEP-SRS-6-1</text>
+<text x="432" y="334" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Maintain exclusive ownership</text>
+<rect x="420" y="372" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="432" y="392" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F2.2  ZEP-SRS-6-6</text>
+<text x="432" y="414" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Block competing thread</text>
+<rect x="420" y="452" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="432" y="472" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F2.3  ZEP-SRS-6-8</text>
+<text x="432" y="494" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Handle mutex acquisition timeout</text>
+<rect x="420" y="532" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="432" y="552" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F2.4  ZEP-SRS-6-11</text>
+<text x="432" y="574" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Reject unauthorized unlock</text>
+<rect x="420" y="612" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="432" y="632" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F2.5  ZEP-SRS-6-12</text>
+<text x="432" y="654" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Manage inherited priority</text>
+<line x1="990" y1="190" x2="990" y2="210" stroke="#64748B" stroke-width="2" stroke-dasharray=""/>
+<rect x="810" y="210" width="360" height="65" rx="6" fill="#315B86" stroke="none"/>
+<text x="990" y="235" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">F3</text>
+<text x="990" y="258" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="middle">Manage semaphore synchronization</text>
+<rect x="810" y="292" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="822" y="312" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F3.1  ZEP-SRS-5-7</text>
+<text x="822" y="334" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Acquire available semaphore</text>
+<rect x="810" y="372" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="822" y="392" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F3.2  ZEP-SRS-5-8</text>
+<text x="822" y="414" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Block and resume waiting thread</text>
+<rect x="810" y="452" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="822" y="472" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F3.3  ZEP-SRS-5-10</text>
+<text x="822" y="494" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Handle semaphore acquisition timeout</text>
+<rect x="810" y="532" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="822" y="552" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F3.4  ZEP-SRS-5-11</text>
+<text x="822" y="574" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Reject unavailable nonblocking</text>
+<text x="822" y="593" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">acquisition</text>
+<rect x="810" y="612" width="360" height="72" rx="5" fill="#EEF4F9" stroke="#CFDCE8"/>
+<text x="822" y="632" font-size="13" fill="#315B86" font-weight="700" text-anchor="start">F3.5  ZEP-SRS-5-14</text>
+<text x="822" y="654" font-size="15" fill="#172B40" font-weight="400" text-anchor="start">Select highest priority waiter</text>
+</svg>

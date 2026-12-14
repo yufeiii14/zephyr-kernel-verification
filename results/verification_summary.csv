@@ -1,0 +1,16 @@
+Module,Test_ID,Requirement_UID,Trials,Pass,Fail,Invalid,Pass_Rate_pct,Passing_Observation_Variants
+semaphore,TC-SEM-01,ZEP-SRS-5-7,30,30,0,0,100.0,1
+semaphore,TC-SEM-02,ZEP-SRS-5-8,30,30,0,0,100.0,1
+semaphore,TC-SEM-03,ZEP-SRS-5-10,30,30,0,0,100.0,1
+semaphore,TC-SEM-04,ZEP-SRS-5-11,30,30,0,0,100.0,1
+semaphore,TC-SEM-05,ZEP-SRS-5-14,30,30,0,0,100.0,1
+mutex,TC-MTX-01,ZEP-SRS-6-1,30,30,0,0,100.0,1
+mutex,TC-MTX-02,ZEP-SRS-6-6,30,30,0,0,100.0,1
+mutex,TC-MTX-03,ZEP-SRS-6-8,30,30,0,0,100.0,1
+mutex,TC-MTX-04,ZEP-SRS-6-11,30,30,0,0,100.0,1
+mutex,TC-MTX-05,ZEP-SRS-6-12,30,30,0,0,100.0,1
+scheduler,TC-SCH-01,ZEP-SRS-2-4,30,30,0,0,100.0,1
+scheduler,TC-SCH-02,ZEP-SRS-2-8,30,30,0,0,100.0,1
+scheduler,TC-SCH-03,ZEP-SRS-2-9,30,30,0,0,100.0,1
+scheduler,TC-SCH-04,ZEP-SRS-2-12,30,30,0,0,100.0,1
+scheduler,TC-SCH-05,ZEP-SRS-2-13,30,30,0,0,100.0,1

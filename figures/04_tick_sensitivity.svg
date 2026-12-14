@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="475" viewBox="0 0 1200 475" font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1200" height="475" rx="0" fill="#FFFFFF" stroke="none"/>
+<text x="35" y="45" font-size="27" fill="#172B40" font-weight="700" text-anchor="start">Clock Tick Frequency and Timeout Overrun</text>
+<text x="35" y="75" font-size="15" fill="#64748B" font-weight="400" text-anchor="start">Requested timeout: 100 ms | 30 samples per test and configuration</text>
+<text x="35" y="145" font-size="17" fill="#172B40" font-weight="700" text-anchor="start">Semaphore (100 Hz)</text>
+<rect x="310" y="120" width="700.0" height="40" rx="5" fill="#315B86" stroke="none"/>
+<text x="1022.0" y="145" font-size="17" fill="#315B86" font-weight="700" text-anchor="start">10 ms</text>
+<text x="35" y="217" font-size="17" fill="#172B40" font-weight="700" text-anchor="start">Semaphore (1000 Hz)</text>
+<rect x="310" y="192" width="70.0" height="40" rx="5" fill="#287D65" stroke="none"/>
+<text x="392.0" y="217" font-size="17" fill="#287D65" font-weight="700" text-anchor="start">1 ms</text>
+<text x="35" y="289" font-size="17" fill="#172B40" font-weight="700" text-anchor="start">Mutex (100 Hz)</text>
+<rect x="310" y="264" width="700.0" height="40" rx="5" fill="#315B86" stroke="none"/>
+<text x="1022.0" y="289" font-size="17" fill="#315B86" font-weight="700" text-anchor="start">10 ms</text>
+<text x="35" y="361" font-size="17" fill="#172B40" font-weight="700" text-anchor="start">Mutex (1000 Hz)</text>
+<rect x="310" y="336" width="70.0" height="40" rx="5" fill="#287D65" stroke="none"/>
+<text x="392.0" y="361" font-size="17" fill="#287D65" font-weight="700" text-anchor="start">1 ms</text>
+<text x="35" y="440" font-size="17" fill="#172B40" font-weight="700" text-anchor="start">Observed overrun fell from 10 ms to 1 ms when the configured tick frequency increased tenfold.</text>
+</svg>
